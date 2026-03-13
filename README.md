@@ -75,7 +75,7 @@ The pipeline follows a simple but scalable modern ELT architecture.
 
 ### Data Pipeline Diagram
 
-![Pipeline Architecture](images/retalio.svg)
+![Pipeline Architecture](Images/retalio.svg)
 
 ---
 
@@ -126,7 +126,7 @@ This step ensured consistent formatting and efficient storage for downstream pro
 
 An **S3 Source Connector** was created in Airbyte to read data directly from the centralized data lake.
 
-![Airbyte Source](images/airbyte_source.png)
+![Airbyte Source](Images/airbyte_source.png)
 
 ---
 
@@ -144,7 +144,7 @@ Within MotherDuck:
 
 A **MotherDuck destination connector** was configured using the generated access token.
 
-![Airbyte Destination](images/airbyte_dest.png)
+![Airbyte Destination](Images/airbyte_dest.png)
 
 ---
 
@@ -154,7 +154,7 @@ An Airbyte **connection pipeline** was created linking:
 
 This automated the movement of raw datasets into the analytics warehouse.
 
-![Airbyte Connection](images/airbyte_conn.png)
+![Airbyte Connection](Images/airbyte_conn.png)
 
 ---
 
@@ -175,7 +175,7 @@ After replication, SQL queries were executed in MotherDuck to:
 - Identify duplicates or missing records
 - Create base tables for analytics
 
-![MotherDuck Validation](images/motherduck.png)
+![MotherDuck Validation](Images/motherduck.png)
 
 ---
 
